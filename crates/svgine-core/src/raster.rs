@@ -5074,8 +5074,8 @@ fn lighting_specular(
             let coeff = libm::powf(nh.max(0.0), exp);
             let o = io;
             let mut sa = 0.0f32;
-            for ch in 0..3 {
-                let v = (coeff * ls.lc[ch]).clamp(0.0, 1.0);
+            for &lc_ch in ls.lc.iter().take(3) {
+                let v = (coeff * lc_ch).clamp(0.0, 1.0);
                 sa = sa.max(v);
             }
             // 链缓冲 = 直色 RGBA。Chrome premul == alpha ⇒ 直色 = 白
