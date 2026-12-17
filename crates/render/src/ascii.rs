@@ -174,7 +174,7 @@ impl CharBuffer {
     fn fill_background(&mut self, x0: usize, y0: usize, w: usize, h: usize, color: (u8, u8, u8)) {
         let x_end = (x0 + w).min(self.width);
         let y_end = (y0 + h).min(self.rows.len());
-        for (y, row) in self.bg.iter_mut().enumerate().skip(y0).take(y_end - y0) {
+        for (_y, row) in self.bg.iter_mut().enumerate().skip(y0).take(y_end - y0) {
             for cell in row.iter_mut().skip(x0).take(x_end - x0) {
                 *cell = Some(color);
             }
