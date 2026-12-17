@@ -31,12 +31,13 @@ FETCH_TIMEOUT_MS = 30000
 # 选型实测记录（2026-10-10，本地快测）：jsonplaceholder 触发「response is
 # not valid UTF-8」（疑似 zstd/编码解码缺口，后续单独修）；hnpwa-vue3 已 404；
 # demo.realworld.io / ourworldindata 本地 0B——均不入选。
+# npmtrends 于 2026-12-16 移除：对 GH Actions 出口 IP 持续 429 限流
+# （12-11~12-17 夜间矩阵连红 7 天均由它导致，其余目标全绿）
 SITES = [
     ("example.com", "https://example.com/", 100, "static"),
     ("todomvc", "https://todomvc.com/", 500, "js"),
     ("learn-svelte", "https://learn.svelte.dev/", 800, "csr"),
     ("caniuse", "https://caniuse.com/", 800, "csr"),
-    ("npmtrends", "https://npmtrends.com/", 300, "csr"),
 ]
 
 
