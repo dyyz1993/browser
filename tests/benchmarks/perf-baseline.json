@@ -1,23 +1,23 @@
 {
   "_meta": {
     "note": "CI 自动维护（perf.yml）；本地机器数字与 CI runner 不可比，勿手改",
-    "updated": "2026-12-22T01:14:03Z",
+    "updated": "2026-12-22T23:40:44Z",
     "platform": "Linux-x86_64"
   },
   "workloads": {
     "layout-heavy": {
-      "median_ms": 355.6,
-      "max_rss_kb": 25376.0,
+      "median_ms": 337.2,
+      "max_rss_kb": 25372.0,
       "runs_ok": "5/5"
     },
     "dom-heavy": {
-      "median_ms": 356.8,
-      "max_rss_kb": 20828.0,
+      "median_ms": 341.3,
+      "max_rss_kb": 20832.0,
       "runs_ok": "5/5"
     },
     "js-heavy": {
-      "median_ms": 412.7,
-      "max_rss_kb": 20864.0,
+      "median_ms": 367.7,
+      "max_rss_kb": 20860.0,
       "runs_ok": "5/5"
     }
   }
